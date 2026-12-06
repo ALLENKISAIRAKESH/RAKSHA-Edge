@@ -1,0 +1,39 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+
+# Runtime SQLite logs & captured evidence frames
+*.db
+*.sqlite
+*.sqlite3
+snapshots/
+captures/
+logs/
+
+# OS / IDE clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Ignore stray root scratch screenshots & non-source folders
+/,,,,,,,,,,,,,,,,,,,,,,,/
+/New folder/
+/RAKSHA-Edge/
+/RAKSHA_Edge_with_SG90_servo/
+/0.26.0
+/[0-9]*.png
+/img*.png
+/img *.png
+/sa.png
+/Mandatory Installation  (1).docx
+
+# Ignore heavy raw media/backups inside Presentation/; keep only final deliverables
+/Presentation/*
+!/Presentation/Vishwakarma Awards 2026-27 Stage 3 Submission - RAKSHA-Edge_v2.pptx
+!/Presentation/RAKSHA-Edge_Complete_Engineering_Drawings.pdf
+!/Presentation/RAKSHA-Edge_Stage3_Working_Prototype_Demo_Compressed.mp4

@@ -1,0 +1,35 @@
+RAKSHA-Edge Raspberry Pi 3B pin map
+=====================================
+
+All GPIO numbers below are BCM numbering. Physical pin numbers refer to the
+40-pin Raspberry Pi header.
+
+Component / signal              BCM GPIO       Physical pin
+-----------------------------------------------------------
+HC-SR04 TRIG                    GPIO24         18
+HC-SR04 ECHO (via divider)      GPIO23         16
+MPU6050 SDA                     GPIO2          3
+MPU6050 SCL                     GPIO3          5
+SG90 servo signal               GPIO18         12
+TB6612FNG STBY                  GPIO25         22
+TB6612FNG PWMA                  GPIO12         32
+TB6612FNG AIN1                  GPIO5          29
+TB6612FNG AIN2                  GPIO6          31
+TB6612FNG PWMB                  GPIO13         33
+TB6612FNG BIN1                  GPIO16         36
+TB6612FNG BIN2                  GPIO20         38
+
+Power / ground:
+- HC-SR04 VCC: Pi 5V, physical pin 2 or 4.
+- MPU6050 VCC: module-supported supply; 3.3V (physical pin 1) is the safer
+  default if supported by the breakout.
+- SG90 red wire: separate regulated 5V supply, not a GPIO pin.
+- SG90 brown/black wire: external supply GND.
+- Pi GND and external servo supply GND must be connected together.
+- TB6612FNG VCC: Pi 3.3V (physical pin 17).
+- TB6612FNG VM: motor battery supply suitable for the motors/driver.
+- All logic grounds must be common.
+- HC-SR04 ECHO is 5V: use a resistor divider before GPIO24.
+
+The servo scans left, centre and right. The navigation code still only moves
+forward or stops; it does not turn the robot to avoid an obstacle.

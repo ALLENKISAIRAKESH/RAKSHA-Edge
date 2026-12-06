@@ -1,0 +1,5 @@
+flask
+gpiozero
+smbus2
+opencv-python
+# Note: picamera2 is installed via apt on Raspberry Pi OS (`sudo apt install -y python3-picamera2`).
