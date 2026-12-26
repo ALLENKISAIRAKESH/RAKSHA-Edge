@@ -21,9 +21,10 @@ desktop.ini
 .vscode/
 .idea/
 
-# Ignore stray root scratch screenshots, logs & legacy duplicate folders
+# Ignore raw scratch folders, screenshots, logs & legacy code backups
 /,,,,,,,,,,,,,,,,,,,,,,,/
 /New folder/
+/Presentation/
 /RAKSHA-Edge/
 /RAKSHA_Edge_with_SG90_servo/
 /0.26.0
@@ -33,10 +34,3 @@ desktop.ini
 /img *.png
 /sa.png
 /Mandatory Installation  (1).docx
-
-# Ignore heavy raw media/backups inside Presentation/; keep only final deliverables
-/Presentation/*
-!/Presentation/Vishwakarma Awards 2026-27 Stage 3 Submission - RAKSHA-Edge_v2.pptx
-!/Presentation/Vishwakarma Awards 2026-27 Stage 3 Submission - RAKSHA-Edge_.pdf
-!/Presentation/RAKSHA-Edge_Complete_Engineering_Drawings.pdf
-!/Presentation/RAKSHA-Edge_Stage3_Working_Prototype_Demo_Compressed.mp4
