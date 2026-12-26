@@ -29,7 +29,9 @@ Power / ground:
 - TB6612FNG VCC: Pi 3.3V (physical pin 17).
 - TB6612FNG VM: motor battery supply suitable for the motors/driver.
 - All logic grounds must be common.
-- HC-SR04 ECHO is 5V: use a resistor divider before GPIO24.
+- HC-SR04 ECHO is 5V: use a resistor divider before GPIO23.
 
-The servo scans left, centre and right. The navigation code still only moves
-forward or stops; it does not turn the robot to avoid an obstacle.
+The SG90 servo scans left, centre, and right (GPIO18). When an obstacle is
+detected within stop thresholds (75 cm front / 60 cm side), the rover stops,
+reverses if needed, performs a fresh sweep-gated turn toward the clearer side,
+and halts with SAFE_STOP/alert logging when YOLOv8n + YuNet confirms a human.

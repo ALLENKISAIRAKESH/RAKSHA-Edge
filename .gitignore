@@ -13,19 +13,21 @@ snapshots/
 captures/
 logs/
 
-# OS / IDE clutter
+# Archives & OS / IDE clutter
+*.zip
 .DS_Store
 Thumbs.db
 desktop.ini
 .vscode/
 .idea/
 
-# Ignore stray root scratch screenshots & non-source folders
+# Ignore stray root scratch screenshots, logs & legacy duplicate folders
 /,,,,,,,,,,,,,,,,,,,,,,,/
 /New folder/
 /RAKSHA-Edge/
 /RAKSHA_Edge_with_SG90_servo/
 /0.26.0
+/raksha.txt
 /[0-9]*.png
 /img*.png
 /img *.png
@@ -35,5 +37,6 @@ desktop.ini
 # Ignore heavy raw media/backups inside Presentation/; keep only final deliverables
 /Presentation/*
 !/Presentation/Vishwakarma Awards 2026-27 Stage 3 Submission - RAKSHA-Edge_v2.pptx
+!/Presentation/Vishwakarma Awards 2026-27 Stage 3 Submission - RAKSHA-Edge_.pdf
 !/Presentation/RAKSHA-Edge_Complete_Engineering_Drawings.pdf
 !/Presentation/RAKSHA-Edge_Stage3_Working_Prototype_Demo_Compressed.mp4
